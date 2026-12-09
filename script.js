@@ -12,3 +12,23 @@ document.querySelectorAll('.site-header nav a').forEach((link) => {
     toggle.setAttribute('aria-expanded', 'false');
   });
 });
+
+const revealTargets = document.querySelectorAll(
+  '.hero-copy, .hero-image-wrap, .intro-copy, .intro-note, .menu-heading, .menu-category, .promise-items, .visit-photo, .visit-info'
+);
+
+revealTargets.forEach((element) => element.classList.add('reveal'));
+
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.12 }
+);
+
+revealTargets.forEach((element) => observer.observe(element));
