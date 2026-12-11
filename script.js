@@ -29,7 +29,7 @@ reviewToggle.addEventListener('click', () => {
 });
 
 const revealTargets = document.querySelectorAll(
-  '.hero-copy, .hero-image-wrap, .intro-copy, .intro-note, .menu-heading, .menu-category, .promise-items, .gallery-copy, .gallery-video-frame, .visit-photo, .visit-info'
+  '.hero-copy, .hero-image-wrap, .intro-copy, .intro-note, .menu-heading, .menu-category, .promise-items, .gallery-copy, .gallery-video-frame, .event-booking-copy, .event-booking-details, .visit-photo, .visit-info'
 );
 
 revealTargets.forEach((element) => element.classList.add('reveal'));
