@@ -597,6 +597,100 @@ img { display: block; }
   background: #000;
 }
 
+.event-booking {
+  display: grid;
+  grid-template-columns: 18% 1fr;
+  gap: 25px;
+  padding: 105px 8vw;
+  background: var(--acid);
+  color: var(--void);
+}
+
+.event-booking-label {
+  color: #4d5e1d;
+  padding-top: 6px;
+}
+
+.event-booking-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.85fr);
+  align-items: center;
+  gap: 8vw;
+}
+
+.event-booking .eyebrow {
+  color: #4d5e1d;
+  margin-bottom: 20px;
+}
+
+.event-booking h2 {
+  max-width: 700px;
+  margin: 0;
+  font: 600 clamp(42px, 5vw, 72px)/0.98 "Playfair Display", serif;
+  letter-spacing: -0.06em;
+}
+
+.event-intro {
+  max-width: 600px;
+  margin: 25px 0 0;
+  line-height: 1.8;
+  color: #354018;
+}
+
+.event-list-heading,
+.event-contact-copy {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.event-list-heading { font-weight: 700; }
+
+.event-types {
+  display: grid;
+  gap: 10px;
+  margin: 15px 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.event-types li {
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(9, 11, 10, 0.24);
+  font: 500 11px "DM Mono", monospace;
+  letter-spacing: 0.04em;
+}
+
+.event-contact-copy { max-width: 360px; }
+
+.event-contact-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.event-contact-links a {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border: 1px solid rgba(9, 11, 10, 0.55);
+  color: var(--void);
+  transition: background 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.event-contact-links svg {
+  width: 22px;
+  height: 22px;
+}
+
+.event-contact-links a:hover,
+.event-contact-links a:focus-visible {
+  background: var(--void);
+  color: var(--acid);
+  transform: translateY(-2px);
+}
+
 .visit {
   display: grid;
   grid-template-columns: 50% 50%;
@@ -746,7 +840,7 @@ img { display: block; }
 .reviews-track {
   display: flex;
   width: max-content;
-  animation: review-marquee 150s linear infinite;
+  animation: review-marquee 240s linear infinite;
 }
 
 .review-group {
@@ -961,6 +1055,19 @@ footer p { max-width: 220px; line-height: 1.6; }
   .gallery-copy h2 { font-size: 52px; }
   .gallery-video-frame { padding: 5px; }
   .gallery-video { max-height: 62vh; }
+
+  .event-booking {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 82px 20px;
+  }
+
+  .event-booking-content {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .event-booking h2 { font-size: 48px; }
 
   .promise-items {
     grid-template-columns: 1fr;
