@@ -13,6 +13,21 @@ document.querySelectorAll('.site-header nav a').forEach((link) => {
   });
 });
 
+const reviewsTrack = document.querySelector('.reviews-track');
+const reviewGroup = document.querySelector('.review-group');
+const reviewToggle = document.querySelector('.review-toggle');
+reviewsTrack.append(reviewGroup.cloneNode(true));
+reviewsTrack.lastElementChild.setAttribute('aria-hidden', 'true');
+reviewToggle.addEventListener('click', () => {
+  const paused = reviewsTrack.classList.toggle('is-paused');
+  reviewToggle.setAttribute('aria-pressed', paused);
+  reviewToggle.setAttribute(
+    'aria-label',
+    `${paused ? 'Play' : 'Pause'} moving customer reviews`
+  );
+  reviewToggle.textContent = paused ? 'Play reviews' : 'Pause reviews';
+});
+
 const revealTargets = document.querySelectorAll(
   '.hero-copy, .hero-image-wrap, .intro-copy, .intro-note, .menu-heading, .menu-category, .promise-items, .visit-photo, .visit-info'
 );
